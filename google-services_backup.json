@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "207370933071",
+    "project_id": "preparation-genie",
+    "storage_bucket": "preparation-genie.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207370933071:android:212c60a5e957c59bafab3a",
+        "android_client_info": {
+          "package_name": "com.balaji.pgapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARqlnB2P3mu5O9FSzM6tLYK1MBJbLqmgk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:207370933071:android:e645ac8170c0695fafab3a",
+        "android_client_info": {
+          "package_name": "com.example.preparation_genie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyARqlnB2P3mu5O9FSzM6tLYK1MBJbLqmgk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

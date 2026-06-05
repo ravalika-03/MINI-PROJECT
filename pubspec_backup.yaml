@@ -1,0 +1,230 @@
+name: preparation_genie
+description: A preparation app with persistent credentials & college branding.
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # PDF Viewer (Updated - Compatible)
+  pdfx: ^2.6.0
+
+  # UI & Fonts
+  google_fonts: ^6.2.1
+
+  # Storage & Auth
+  shared_preferences: ^2.3.2
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+
+  # File Access
+  path_provider: ^2.1.5
+
+  # Network & Utils
+  dio: ^5.7.0
+  permission_handler: ^12.0.0
+  another_flushbar: ^1.12.30
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+  flutter_launcher_icons: ^0.14.1
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+
+    # Logo
+    - assets/logo.png
+
+    # ================= SUBJECT PDFs =================
+
+    # 1. Matrices and Calculus
+    - assets/pdfs/M&C_unit1.pdf
+    - assets/pdfs/M&C_unit2.pdf
+    - assets/pdfs/M&C_unit3.pdf
+    - assets/pdfs/M&C_unit4.pdf
+    - assets/pdfs/M&C_unit5.pdf
+
+    # 2. Engineering Chemistry
+    - assets/pdfs/Chem_unit1.pdf
+    - assets/pdfs/Chem_unit2.pdf
+    - assets/pdfs/Chem_unit3.pdf
+    - assets/pdfs/Chem_unit4.pdf
+    - assets/pdfs/Chem_unit5.pdf
+
+    # 3. Programming for Problem Solving
+    - assets/pdfs/PPS_unit1.pdf
+    - assets/pdfs/PPS_unit2.pdf
+    - assets/pdfs/PPS_unit3.pdf
+    - assets/pdfs/PPS_unit4.pdf
+    - assets/pdfs/PPS_unit5.pdf
+
+    # 4. Basic Electronic Engineering
+    - assets/pdfs/Electronics_unit1.pdf
+    - assets/pdfs/Electronics_unit2.pdf
+    - assets/pdfs/Electronics_unit3.pdf
+    - assets/pdfs/Electronics_unit4.pdf
+    - assets/pdfs/Electronics_unit5.pdf
+
+    # 5. ODE & Vector Calculus
+    - assets/pdfs/ODEVC_unit1.pdf
+    - assets/pdfs/ODEVC_unit2.pdf
+    - assets/pdfs/ODEVC_unit3.pdf
+    - assets/pdfs/ODEVC_unit4.pdf
+    - assets/pdfs/ODEVC_unit5.pdf
+
+    # 6. Physics
+    - assets/pdfs/Physics_unit1.pdf
+    - assets/pdfs/Physics_unit2.pdf
+    - assets/pdfs/Physics_unit3.pdf
+    - assets/pdfs/Physics_unit4.pdf
+    - assets/pdfs/Physics_unit5.pdf
+
+    # 7. EDC
+    - assets/pdfs/EDC_unit1.pdf
+    - assets/pdfs/EDC_unit2.pdf
+    - assets/pdfs/EDC_unit3.pdf
+    - assets/pdfs/EDC_unit4.pdf
+    - assets/pdfs/EDC_unit5.pdf
+
+    # 8. English
+    - assets/pdfs/English_unit1.pdf
+    - assets/pdfs/English_unit2.pdf
+    - assets/pdfs/English_unit3.pdf
+    - assets/pdfs/English_unit4.pdf
+    - assets/pdfs/English_unit5.pdf
+
+    # 9. Statistics
+    - assets/pdfs/Stats_unit1.pdf
+    - assets/pdfs/Stats_unit2.pdf
+    - assets/pdfs/Stats_unit3.pdf
+    - assets/pdfs/Stats_unit4.pdf
+    - assets/pdfs/Stats_unit5.pdf
+
+    # 10. Data Structures
+    - assets/pdfs/DS_unit1.pdf
+    - assets/pdfs/DS_unit2.pdf
+    - assets/pdfs/DS_unit3.pdf
+    - assets/pdfs/DS_unit4.pdf
+    - assets/pdfs/DS_unit5.pdf
+
+    # 11. COSM
+    - assets/pdfs/COSM_unit1.pdf
+    - assets/pdfs/COSM_unit2.pdf
+    - assets/pdfs/COSM_unit3.pdf
+    - assets/pdfs/COSM_unit4.pdf
+    - assets/pdfs/COSM_unit5.pdf
+
+    # 12. COA
+    - assets/pdfs/COA_unit1.pdf
+    - assets/pdfs/COA_unit2.pdf
+    - assets/pdfs/COA_unit3.pdf
+    - assets/pdfs/COA_unit4.pdf
+    - assets/pdfs/COA_unit5.pdf
+
+    # 13. Java
+    - assets/pdfs/Java_unit1.pdf
+    - assets/pdfs/Java_unit2.pdf
+    - assets/pdfs/Java_unit3.pdf
+    - assets/pdfs/Java_unit4.pdf
+    - assets/pdfs/Java_unit5.pdf
+
+    # 14. Discrete Math
+    - assets/pdfs/DM_unit1.pdf
+    - assets/pdfs/DM_unit2.pdf
+    - assets/pdfs/DM_unit3.pdf
+    - assets/pdfs/DM_unit4.pdf
+    - assets/pdfs/DM_unit5.pdf
+
+    # 15. BEFA
+    - assets/pdfs/BEFA_unit1.pdf
+    - assets/pdfs/BEFA_unit2.pdf
+    - assets/pdfs/BEFA_unit3.pdf
+    - assets/pdfs/BEFA_unit4.pdf
+    - assets/pdfs/BEFA_unit5.pdf
+
+    # 16. DBMS
+    - assets/pdfs/DBMS_unit1.pdf
+    - assets/pdfs/DBMS_unit2.pdf
+    - assets/pdfs/DBMS_unit3.pdf
+    - assets/pdfs/DBMS_unit4.pdf
+    - assets/pdfs/DBMS_unit5.pdf
+
+    # 17. OS
+    - assets/pdfs/OS_unit1.pdf
+    - assets/pdfs/OS_unit2.pdf
+    - assets/pdfs/OS_unit3.pdf
+    - assets/pdfs/OS_unit4.pdf
+    - assets/pdfs/OS_unit5.pdf
+
+    # 18. Software Engineering
+    - assets/pdfs/SE_unit1.pdf
+    - assets/pdfs/SE_unit2.pdf
+    - assets/pdfs/SE_unit3.pdf
+    - assets/pdfs/SE_unit4.pdf
+    - assets/pdfs/SE_unit5.pdf
+
+    # 19. Computer Networks
+    - assets/pdfs/CN_unit1.pdf
+    - assets/pdfs/CN_unit2.pdf
+    - assets/pdfs/CN_unit3.pdf
+    - assets/pdfs/CN_unit4.pdf
+    - assets/pdfs/CN_unit5.pdf
+
+    # 20. Algorithms
+    - assets/pdfs/Algo_unit1.pdf
+    - assets/pdfs/Algo_unit2.pdf
+    - assets/pdfs/Algo_unit3.pdf
+    - assets/pdfs/Algo_unit4.pdf
+    - assets/pdfs/Algo_unit5.pdf
+
+    # 21. AI
+    - assets/pdfs/AI_unit1.pdf
+    - assets/pdfs/AI_unit2.pdf
+    - assets/pdfs/AI_unit3.pdf
+    - assets/pdfs/AI_unit4.pdf
+    - assets/pdfs/AI_unit5.pdf
+
+    # ========== Previous Year Questions ==========
+    - assets/pdfs/PYQ_Physics_2024.pdf
+    - assets/pdfs/PYQ_Physics_2023.pdf
+    - assets/pdfs/PYQ_PPS_2023.pdf
+    - assets/pdfs/PYQ_PPS_2024.pdf
+    - assets/pdfs/PYQ_Chem_2023.pdf
+    - assets/pdfs/PYQ_Chem_2024.pdf
+    - assets/pdfs/PYQ_COSM_2024.pdf
+    - assets/pdfs/PYQ_DS_2024.pdf
+    - assets/pdfs/PYQ_COA_2024.pdf
+    - assets/pdfs/PYQ_EDC_2023.pdf
+    - assets/pdfs/PYQ_EDC_2024.pdf
+    - assets/pdfs/PYQ_English_2023.pdf
+    - assets/pdfs/PYQ_English_2024.pdf
+    - assets/pdfs/PYQ_Electronics_2024.pdf
+    - assets/pdfs/PYQ_Electronics_2023.pdf
+    - assets/pdfs/PYQ_Java_2024.pdf
+    - assets/pdfs/PYQ_M&C_2023.pdf
+    - assets/pdfs/PYQ_M&C_2024.pdf
+    - assets/pdfs/PYQ_ODEVC_2024.pdf
+    - assets/pdfs/PYQ_ODEVC_2023.pdf
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/app_icon/ic_launcher.png"
